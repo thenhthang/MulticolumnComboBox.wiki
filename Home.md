@@ -1,2 +1,2 @@
 Welcome to the MulticolumnComboBox wiki!
-![](https://pasteboard.co/IpQEICM.gif)
+[https://imgur.com/D11b5ds](https://imgur.com/D11b5ds)
